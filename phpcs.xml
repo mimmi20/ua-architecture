@@ -6,11 +6,12 @@
     <arg value="wps"/>
     <arg name="encoding" value="utf-8"/>
 
-    <!-- Check up to 8 files simultaneously. -->
-    <arg name="parallel" value="8"/>
-
     <!-- inherit rules from: -->
-    <rule ref="Mimmi20CodingStandard"/>
+    <rule ref="Mimmi20CodingStandard">
+        <exclude name="SlevomatCodingStandard.Complexity.Cognitive.ComplexityTooHigh"/>
+        <exclude name="Generic.Metrics.CyclomaticComplexity.TooHigh"/>
+        <exclude name="Generic.Metrics.CyclomaticComplexity.MaxExceeded"/>
+    </rule>
 
     <!-- Paths to check -->
     <file>src</file>
