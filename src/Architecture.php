@@ -11,7 +11,7 @@
 
 declare(strict_types = 1);
 
-namespace src;
+namespace UaArchitecture;
 
 use function mb_strtolower;
 
