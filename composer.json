@@ -41,6 +41,16 @@
   },
   "minimum-stability": "stable",
   "prefer-stable": true,
+  "autoload": {
+    "psr-4": {
+      "UaArchitecture\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "UaArchitectureTest\\": "tests/"
+    }
+  },
   "config": {
     "allow-plugins": {
       "dealerdirect/phpcodesniffer-composer-installer": true,
