@@ -5,7 +5,7 @@ parameters:
 
   parallel:
     maximumNumberOfProcesses: 1
-    processTimeout: 600.0
+    processTimeout: 200.0
 
   paths:
     - src
@@ -58,7 +58,7 @@ parameters:
   reportAlwaysTrueInLastCondition: true
 
   # reports violations of parameter type contravariance and return type covariance
-  reportMaybesInMethodSignatures: false # todo: fix
+  reportMaybesInMethodSignatures: true
 
   # reports violations of property type invariance
   reportMaybesInPropertyPhpDocTypes: true
@@ -84,7 +84,7 @@ parameters:
       tooWideThrowType: true
 
   type_coverage:
-    return_type: 99.8
+    return_type: 100
     param_type: 100
     property_type: 100
     constant_type: 100
